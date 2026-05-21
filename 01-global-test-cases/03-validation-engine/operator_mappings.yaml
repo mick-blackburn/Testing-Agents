@@ -1,0 +1,9 @@
+operators:
+  required:
+    description: field must exist and not be empty
+  equals:
+    description: field value must equal expected value
+  in:
+    description: field value must be one of expected values
+  regex:
+    description: field value must match regex pattern

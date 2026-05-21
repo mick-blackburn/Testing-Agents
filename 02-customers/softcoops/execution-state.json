@@ -1,0 +1,133 @@
+{
+  "customer": "softcoops",
+  "run_id": "RUN-20260324-171536",
+  "tracking_format": "TEST-{scenario}-{run}",
+  "entries": [
+    {
+      "tracking_value": "TEST-PREPARATION-004",
+      "entity": "environment",
+      "field": "login_validation",
+      "current_state": "passed",
+      "last_agent": "preparation-agent",
+      "last_stage": "intake-and-access",
+      "status": "pass"
+    },
+    {
+      "tracking_value": "TEST-PREPARATION-004",
+      "entity": "environment",
+      "field": "version_detected",
+      "current_state": "10.9.1",
+      "last_agent": "preparation-agent",
+      "last_stage": "intake-and-access",
+      "status": "pass"
+    },
+    {
+      "tracking_value": "TEST-PREPARATION-004",
+      "entity": "environment",
+      "field": "modules_available",
+      "current_state": "Admin,eReq,System",
+      "last_agent": "preparation-agent",
+      "last_stage": "intake-and-access",
+      "status": "pass"
+    },
+    {
+      "tracking_value": "TEST-PREPARATION-004",
+      "entity": "master-data",
+      "field": "supplier_setup_status",
+      "current_state": "TEST-VENDOR-001 mirrored in eReqSupplierList and vendorList under MAIN",
+      "last_agent": "preparation-agent",
+      "last_stage": "master-data-and-seed-validation",
+      "status": "pass"
+    },
+    {
+      "tracking_value": "TEST-PREPARATION-004",
+      "entity": "master-data",
+      "field": "product_setup_status",
+      "current_state": "TEST-PROD-2WAY and TEST-PROD-3WAY created in eReq > Products > P2PProducts List items under MAIN",
+      "last_agent": "preparation-agent",
+      "last_stage": "master-data-and-seed-validation",
+      "status": "pass"
+    },
+    {
+      "tracking_value": "TEST-APA-001-170509",
+      "entity": "ap-non-po-access",
+      "field": "new_invoices_visibility",
+      "current_state": "not_visible",
+      "last_agent": "ap-processor",
+      "last_stage": "transaction-initiation",
+      "status": "fail"
+    },
+    {
+      "tracking_value": "TEST-APA-001-171026",
+      "entity": "ap-non-po-access",
+      "field": "new_invoices_visibility",
+      "current_state": "visible",
+      "last_agent": "ap-processor",
+      "last_stage": "transaction-initiation",
+      "status": "pass"
+    },
+    {
+      "tracking_value": "TEST-APA-001-171026",
+      "entity": "ap-non-po-data",
+      "field": "document_source",
+      "current_state": "02-customers/softcoops/data/non_po_invoices/Demo101.pdf",
+      "last_agent": "ap-processor",
+      "last_stage": "transaction-initiation",
+      "status": "pass"
+    },
+    {
+      "tracking_value": "TEST-APA-001-171026",
+      "entity": "ap-non-po-creation",
+      "field": "create_header_and_row_from_scratch",
+      "current_state": "missing_ui_action_path",
+      "last_agent": "ap-processor",
+      "last_stage": "transaction-initiation",
+      "status": "fail"
+    },
+    {
+      "tracking_value": "TEST-APA-001-171536",
+      "entity": "ap-non-po-access",
+      "field": "new_invoices_visibility",
+      "current_state": "visible",
+      "last_agent": "ap-processor",
+      "last_stage": "transaction-initiation",
+      "status": "pass"
+    },
+    {
+      "tracking_value": "TEST-APA-001-171536",
+      "entity": "ap-non-po-creation",
+      "field": "new_action_visibility",
+      "current_state": "visible",
+      "last_agent": "ap-processor",
+      "last_stage": "transaction-initiation",
+      "status": "pass"
+    },
+    {
+      "tracking_value": "TEST-APA-001-171536",
+      "entity": "ap-non-po-data",
+      "field": "target_org",
+      "current_state": "AUTO Automation Test",
+      "last_agent": "ap-processor",
+      "last_stage": "transaction-initiation",
+      "status": "pass"
+    },
+    {
+      "tracking_value": "TEST-APA-001-171536",
+      "entity": "ap-non-po-data",
+      "field": "document_source",
+      "current_state": "02-customers/softcoops/data/non_po_invoices/Demo101.pdf",
+      "last_agent": "ap-processor",
+      "last_stage": "transaction-initiation",
+      "status": "pass"
+    },
+    {
+      "tracking_value": "TEST-APA-001-171536",
+      "entity": "ap-non-po-upload",
+      "field": "file_upload_status",
+      "current_state": "failed_allowed_root_restriction",
+      "last_agent": "ap-processor",
+      "last_stage": "transaction-initiation",
+      "status": "fail"
+    }
+  ]
+}

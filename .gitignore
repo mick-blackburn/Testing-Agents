@@ -1,0 +1,10 @@
+# Local Python/browser automation environments
+.venv/
+.venv-playwright/
+.playwright-browsers/
+.uv-cache/
+.tmp/
+
+# Python cache artifacts
+__pycache__/
+*.py[cod]

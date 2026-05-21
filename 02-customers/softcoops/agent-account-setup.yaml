@@ -1,0 +1,63 @@
+customer: softcoops
+credential_store: windows_credential_manager
+data_sources:
+  non_po_invoice_documents: 02-customers/softcoops/data/non_po_invoices
+  non_po_invoice_org: AUTO
+  non_po_invoice_existing_case: 02-customers/softcoops/data/ap-non-po.yaml
+
+users:
+  - alias: Auto Setup
+    global_agent: preparation-agent
+    username: "Auto Setup"
+    secret_ref: wincred://testing-agents-softcoops-auto-setup
+    org: AUTO
+    active: true
+
+  - alias: Auto DC User
+    global_agent: delivery-consultant
+    username: "Auto DC User"
+    secret_ref: wincred://testing-agents-softcoops-auto-dc-user
+    org: AUTO
+    active: true
+
+  - alias: Auto AP User
+    global_agent: ap-processor
+    username: "Auto AP User"
+    secret_ref: wincred://testing-agents-softcoops-auto-ap-user
+    org: AUTO
+    active: true
+
+  - alias: Auto eReq User
+    global_agent: requisitioner
+    username: "Auto eReq User"
+    secret_ref: wincred://testing-agents-softcoops-auto-ereq-user
+    org: AUTO
+    active: true
+
+  - alias: Auto PAS User
+    global_agent: requisitioner
+    username: "Auto PAS User"
+    secret_ref: wincred://testing-agents-softcoops-auto-pas-user
+    org: AUTO
+    active: true
+
+  - alias: Auto Verifier
+    global_agent: verifier
+    username: "Auto Verifier"
+    secret_ref: wincred://testing-agents-softcoops-auto-verifier
+    org: AUTO
+    active: true
+
+  - alias: Auto Approver
+    global_agent: approver
+    username: "Auto Approver"
+    secret_ref: wincred://testing-agents-softcoops-auto-approver
+    org: AUTO
+    active: true
+
+  - alias: Auto Contract User
+    global_agent: contract-manager
+    username: "Auto Contract User"
+    secret_ref: wincred://testing-agents-softcoops-auto-contract-user
+    org: AUTO
+    active: true

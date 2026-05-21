@@ -1,0 +1,216 @@
+{
+  "customer": "softcoops",
+  "summary": {
+    "pass_count": 1,
+    "fail_count": 1
+  },
+  "findings_summary": {
+    "total_findings": 4,
+    "by_id": {
+      "product_setup_blocked": 1,
+      "ap_non_po_access_missing_new_invoices": 1,
+      "missing_ui_action_non_po_create_from_scratch": 1,
+      "execution_env_upload_root_restriction": 1
+    }
+  },
+  "scenarios": {
+    "PREPARATION-ONLY": {
+      "status": "PASS",
+      "last_run": "RUN-20260324-162630",
+      "tracking_value": "TEST-PREPARATION-004",
+      "validation_result": "PASS",
+      "state": "PREPARATION_READY",
+      "history": [
+        {
+          "run_id": "RUN-20260324-154704",
+          "result": "PASS"
+        },
+        {
+          "run_id": "RUN-20260324-161302",
+          "result": "FAIL",
+          "reason": "product_setup_blocked"
+        },
+        {
+          "run_id": "RUN-20260324-162630",
+          "result": "PASS"
+        }
+      ]
+    },
+    "APA-001": {
+      "status": "FAIL",
+      "last_run": "DRYRUN-20260514-113409",
+      "tracking_value": "TEST-APA-001-20260514-113409",
+      "validation_result": "DRY_RUN_BLOCKED",
+      "state": "DRY_RUN_BLOCKED",
+      "history": [
+        {
+          "run_id": "RUN-20260324-170509",
+          "result": "FAIL",
+          "reason": "ap_non_po_access_missing_new_invoices"
+        },
+        {
+          "run_id": "RUN-20260324-171026",
+          "result": "FAIL",
+          "reason": "missing_ui_action_non_po_create_from_scratch"
+        },
+        {
+          "run_id": "RUN-20260324-171536",
+          "result": "FAIL",
+          "reason": "execution_env_upload_root_restriction"
+        },
+        {
+          "run_id": "DRYRUN-20260514-113409",
+          "result": "DRY_RUN_BLOCKED",
+          "reason": "dry_run_static_checks"
+        }
+      ],
+      "name": "New Non PO Invoice",
+      "module": "ap-automation",
+      "dry_run": {
+        "run_id": "DRYRUN-20260514-113409",
+        "tracking_value": "TEST-APA-001-20260514-113409",
+        "checked_at": "2026-05-14T11:34:09+01:00",
+        "live_execution_possible": false,
+        "checks": [
+          {
+            "id": "APA-001 - New Non PO Invoice.md_exists",
+            "status": "PASS",
+            "detail": "APA-001 - New Non PO Invoice.md exists"
+          },
+          {
+            "id": "auto-ap-user.md_exists",
+            "status": "PASS",
+            "detail": "auto-ap-user.md exists"
+          },
+          {
+            "id": "run-config.yaml_exists",
+            "status": "PASS",
+            "detail": "run-config.yaml exists"
+          },
+          {
+            "id": "customer-config.yaml_exists",
+            "status": "PASS",
+            "detail": "customer-config.yaml exists"
+          },
+          {
+            "id": "agent-account-setup.yaml_exists",
+            "status": "PASS",
+            "detail": "agent-account-setup.yaml exists"
+          },
+          {
+            "id": "ap-non-po.yaml_exists",
+            "status": "PASS",
+            "detail": "ap-non-po.yaml exists"
+          },
+          {
+            "id": "manifest.yaml_exists",
+            "status": "PASS",
+            "detail": "manifest.yaml exists"
+          },
+          {
+            "id": "findings.yaml_exists",
+            "status": "PASS",
+            "detail": "findings.yaml exists"
+          },
+          {
+            "id": "invoice-actions.py_exists",
+            "status": "PASS",
+            "detail": "invoice-actions.py exists"
+          },
+          {
+            "id": "canonical_case_id",
+            "status": "PASS",
+            "detail": "Canonical case ID is APA-001"
+          },
+          {
+            "id": "canonical_module",
+            "status": "PASS",
+            "detail": "Canonical module is ap-automation"
+          },
+          {
+            "id": "new_invoices_scope_rule",
+            "status": "PASS",
+            "detail": "Canonical case and AP Processor prompt require AP Tasks > New Invoices"
+          },
+          {
+            "id": "run_scope",
+            "status": "PASS",
+            "detail": "run-config scopes execution to APA-001/ap-automation"
+          },
+          {
+            "id": "environment_url_test_precondition",
+            "status": "BLOCKED",
+            "detail": "Environment URL does not contain -uat or -test"
+          },
+          {
+            "id": "ap-processor_mapping",
+            "status": "PASS",
+            "detail": "AP Processor has an active username and external wincred secret reference"
+          },
+          {
+            "id": "delivery-consultant_mapping",
+            "status": "PASS",
+            "detail": "Delivery Consultant has an active username and external wincred secret reference"
+          },
+          {
+            "id": "ap_non_po_org",
+            "status": "PASS",
+            "detail": "AP Non-PO org is configured"
+          },
+          {
+            "id": "existing_case_id",
+            "status": "PASS",
+            "detail": "Existing case ID is configured for queue-scoped Mode A"
+          },
+          {
+            "id": "vendor_identifier",
+            "status": "PASS",
+            "detail": "Vendor identifier is configured"
+          },
+          {
+            "id": "demo101_pdf_path",
+            "status": "PASS",
+            "detail": "Demo101.pdf exists at 02-customers/softcoops/data/non_po_invoices/Demo101.pdf"
+          },
+          {
+            "id": "queue_scoped_ui_actions",
+            "status": "PASS",
+            "detail": "Queue-scoped New Invoices UI actions exist"
+          },
+          {
+            "id": "create_non_po_invoice_from_scratch",
+            "status": "BLOCKED",
+            "detail": "create_non_po_invoice_from_scratch remains fail-closed"
+          },
+          {
+            "id": "upload_root_restriction",
+            "status": "BLOCKED",
+            "detail": "FAILED_UPLOAD_FILE_ROOT_RESTRICTION remains a recorded live-run blocker"
+          },
+          {
+            "id": "new_invoices_access_history",
+            "status": "WARN",
+            "detail": "Prior access finding exists; dry-run cannot verify current live queue visibility"
+          }
+        ],
+        "blockers": [
+          {
+            "id": "environment_url_test_precondition",
+            "status": "BLOCKED",
+            "detail": "Environment URL does not contain -uat or -test"
+          },
+          {
+            "id": "create_non_po_invoice_from_scratch",
+            "status": "BLOCKED",
+            "detail": "create_non_po_invoice_from_scratch remains fail-closed"
+          },
+          {
+            "id": "upload_root_restriction",
+            "status": "BLOCKED",
+            "detail": "FAILED_UPLOAD_FILE_ROOT_RESTRICTION remains a recorded live-run blocker"
+          }
+        ]
+      }
+    }
+  }
+}

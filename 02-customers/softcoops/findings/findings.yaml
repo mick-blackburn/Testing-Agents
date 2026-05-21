@@ -1,0 +1,30 @@
+customer: softcoops
+findings:
+  - id: product_setup_blocked
+    run_id: RUN-20260324-161302
+    tracking_value: TEST-PREPARATION-003
+    area: master-data
+    severity: medium
+    summary: Product setup under MAIN could not be completed in the live preparation flow.
+    detail: The eReq Products New action opened a new product list definition path rather than executable product item setup.
+  - id: ap_non_po_access_missing_new_invoices
+    run_id: RUN-20260324-170509
+    tracking_value: TEST-APA-001-170509
+    area: ap-automation
+    severity: high
+    summary: AP Non-PO start queue is not visible for the acting AP user.
+    detail: `AP Tasks > New Invoices` was not available to `Auto AP User`; scenario outcome is fail with required user access update.
+  - id: missing_ui_action_non_po_create_from_scratch
+    run_id: RUN-20260324-171026
+    tracking_value: TEST-APA-001-171026
+    area: ap-automation
+    severity: high
+    summary: AP Non-PO create-from-scratch action path is not available from New Invoices.
+    detail: `AP Tasks > New Invoices` was visible for `Auto AP User`, but no executable UI action was available to create a new Non-PO invoice header and row from scratch using `02-customers/softcoops/data/non_po_invoices/Demo101.pdf`.
+  - id: execution_env_upload_root_restriction
+    run_id: RUN-20260324-171536
+    tracking_value: TEST-APA-001-171536
+    area: ap-automation
+    severity: high
+    summary: AP Non-PO file upload is blocked by local Playwright file-root restrictions.
+    detail: In `AUTO Automation Test` org, `New Invoices > New > Invoice (Advanced)` opened the Upload file dialog, but upload of `02-customers/softcoops/data/non_po_invoices/Demo101.pdf` failed because tool file access is restricted to `C:\\Windows\\System32`.

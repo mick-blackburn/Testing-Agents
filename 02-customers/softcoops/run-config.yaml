@@ -1,0 +1,9 @@
+run_mode: full_execution
+
+# Optional scope filter used by the orchestrator for scenario selection and by the
+# report seeding script to define the "customer test script".
+scope:
+  modules:
+    - ap-automation
+  scenarios:
+    - APA-001

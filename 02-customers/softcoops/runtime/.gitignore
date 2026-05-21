@@ -1,0 +1,3 @@
+# Runtime artifacts only. Do not commit staged uploads, screenshots, logs, or evidence.
+*
+!.gitignore

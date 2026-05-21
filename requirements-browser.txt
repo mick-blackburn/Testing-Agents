@@ -1,0 +1,13 @@
+# Optional local dependencies for future controlled browser discovery.
+# Installing these packages does not authorize or start a live browser run.
+#
+# Suggested setup on this workstation uses Python 3.12 because Python 3.14 is
+# not currently compatible with the Playwright Python package:
+#   uv venv --python 3.12 .venv-playwright
+#   uv pip install --python .venv-playwright\Scripts\python.exe --no-cache -r requirements-browser.txt
+#   $env:PLAYWRIGHT_BROWSERS_PATH = Join-Path (Get-Location) '.playwright-browsers'
+#   .\.venv-playwright\Scripts\python.exe -m playwright install chromium
+
+playwright>=1.44,<2
+PyYAML>=6,<7
+openpyxl>=3.1,<4

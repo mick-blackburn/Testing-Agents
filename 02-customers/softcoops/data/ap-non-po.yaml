@@ -1,0 +1,15 @@
+# SoftCoOps customer input for AP Non-PO scenario execution.
+# This is structured input only (no behavior, no credentials).
+
+ap_non_po:
+  org: AUTO
+
+  # Temporary process for Wave 1: user-uploaded case to proceed with template testing.
+  # The AP Processor must open this case strictly from `AP Tasks > New Invoices`.
+  existing_case_id: "103099"
+
+  # Use preparation-seeded master data identifiers (global test data).
+  vendor_identifier: TEST-VENDOR-001
+  product_identifiers:
+    - TEST-PROD-2WAY
+    - TEST-PROD-3WAY

@@ -1,0 +1,13 @@
+customer: softcoops
+dataset: non_po_invoices
+usage:
+  scenario_ids:
+    - APA-001
+  notes:
+    - Use these files as source documents for Non-PO invoice creation.
+    - For SoftCoOps Non-PO creation, set upload organisation to AUTO Automation Test.
+    - Agent must create invoice header and at least one invoice row from scratch.
+files:
+  - name: Demo101.pdf
+    relative_path: 02-customers/softcoops/data/non_po_invoices/Demo101.pdf
+    active: true

@@ -1,0 +1,42 @@
+users:
+  - alias: Auto Setup
+    global_agent: preparation-agent
+    username: "Auto Setup"
+    secret_ref: wincred://testing-agents-softcoops-auto-setup
+    active: true
+
+  - alias: Auto AP User
+    global_agent: auto-ap-user
+    username: "Auto AP User"
+    secret_ref: wincred://testing-agents-softcoops-auto-ap-user
+    active: true
+
+  - alias: Auto eReq User
+    global_agent: auto-ereq-user
+    username: "Auto eReq User"
+    secret_ref: wincred://testing-agents-softcoops-auto-ereq-user
+    active: true
+
+  - alias: Auto PAS User
+    global_agent: auto-pas-user
+    username: "Auto PAS User"
+    secret_ref: wincred://testing-agents-softcoops-auto-pas-user
+    active: true
+
+  - alias: Auto Verifier
+    global_agent: auto-verifier
+    username: "Auto Verifier"
+    secret_ref: wincred://testing-agents-softcoops-auto-verifier
+    active: true
+
+  - alias: Auto Approver
+    global_agent: auto-approver
+    username: "Auto Approver"
+    secret_ref: wincred://testing-agents-softcoops-auto-approver
+    active: true
+
+  - alias: Auto Contract User
+    global_agent: auto-contract-user
+    username: "Auto Contract User"
+    secret_ref: wincred://testing-agents-softcoops-auto-contract-user
+    active: true

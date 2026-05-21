@@ -1,0 +1,4 @@
+interface:
+  display_name: "Evaluation Committee"
+  short_description: "Scaffold, run, and remember project committees"
+  default_prompt: "Use $evaluation-committee to scaffold the committee pack, run a critical review, write meeting minutes, and update project memory."

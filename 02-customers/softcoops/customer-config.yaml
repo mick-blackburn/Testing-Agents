@@ -1,0 +1,14 @@
+customer: softcoops
+
+system:
+  version: 10.9.1
+
+environment:
+  url: https://softcoops.softco.com:8443/softco/
+  url_confirmed: true
+  url_safety_note: Internal SoftCo test system; UAT-equivalent despite no -uat URL marker.
+  environment_type: uat
+  allow_live_browser_run: false
+
+orgs:
+  - AUTO
